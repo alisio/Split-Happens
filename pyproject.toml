@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "split-happens"
+version = "0.1.0"
+description = "CLI tool to split PDF files into individual pages"
+requires-python = ">=3.8"
+dependencies = [
+    "pypdf>=3.0.0",
+]
+authors = [
+    { name = "Antonio Alisio de Meneses Cordeiro", email = "alisio.meneses@gmail.com" },
+]
+license = { text = "MIT" }
+
+[project.scripts]
+split-happens = "pdf_splitter.cli:main"
