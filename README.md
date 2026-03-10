@@ -2,6 +2,8 @@
 
 Command line tool to split PDF files into individual pages.
 
+![Logo](./assets/logo.png){width=400px}
+
 ## Installation
 
 ```bash
